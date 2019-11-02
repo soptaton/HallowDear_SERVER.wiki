@@ -1,7 +1,7 @@
 # Request
 
 ## URL
-[POST] ~/show/like
+[POST] ~/user/contracts
 
 | 변수 | 타입 | 설명 |
 |:-------:|:-------:|:-------:|
