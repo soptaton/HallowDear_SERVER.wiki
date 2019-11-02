@@ -8,6 +8,6 @@
 |name    |String   |제품명     |
 |userIdx |Int   |유저아이디(1)     |
 |price    |String   |가격    |
-|point |String   |받는 사람    |
+|point |Int   |포인트    |
 |date    |String   |날짜    |
 |productIdx |Int   |제품 아이디    |
