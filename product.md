@@ -1,7 +1,7 @@
 # Request
 
 ## URL
-[GET] ~/product
+[GET] ~/products
 
 | 변수 | 타입 | 설명 |
 |:-------:|:-------:|:-------:|
