@@ -17,7 +17,7 @@
             "name": "타투 스티커",
             "userIdx": 1,
             "price": "2000",
-            "givePerson": "하담",
+            "point": 200,
             "date": "2019-11-3",
             "productIdx": 1
         }
