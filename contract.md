@@ -1,7 +1,7 @@
 # Request
 
 ## URL
-[GET] ~user/contracts
+[POST] ~user/contracts
 
 | 변수 | 타입 | 설명 |
 |:-------:|:-------:|:-------:|
